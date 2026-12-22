@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="198" viewBox="0 0 1000 198" role="img" aria-label="Terry Zhao — AI graduate student at Hawaiʻi Pacific University">
+<rect width="1000" height="198" rx="24" fill="#1035e7"/>
+<g fill="none" stroke-width="29" stroke-linecap="round" stroke-linejoin="round">
+<path d="M59 71 L144 60 L54 155 L143 144" stroke="#091647"/>
+<path d="M55 61 L140 50 L50 145 L139 134" stroke="white"/>
+</g>
+<path id="star" fill="#b6fc38" d="M39 20Q42 35 56 37Q42 40 39 54Q36 40 22 37Q36 34 39 20M162 138Q165 153 179 155Q165 158 162 172Q159 158 145 155Q159 152 162 138"/>
+<g font-family="Verdana,Arial,sans-serif" fill="white">
+<text x="211" y="96" font-size="59" font-weight="700" letter-spacing="-2">Terry Zhao</text>
+<text x="214" y="140" font-size="23">AI graduate student at Hawaiʻi Pacific University</text>
+</g>
+<g fill="none" stroke="#88aaff" stroke-width="2.3">
+<path d="M787 57L867 32 946 98 867 165 787 57 867 99 946 98 867 32 787 141 867 165M787 141L867 99"/>
+</g>
+<g fill="white"><circle cx="787" cy="57" r="9"/><circle cx="787" cy="141" r="9"/><circle cx="867" cy="32" r="9"/><circle cx="867" cy="165" r="9"/></g>
+<g fill="#b6fc38"><circle cx="867" cy="99" r="11"/><circle cx="946" cy="98" r="13"/></g>
+</svg>
